@@ -8,3 +8,8 @@ This version of bo(rs) acts only as aliases for GitHub's Merge Queue. It has 3 r
 
 try builds that require rebase can be achieved also using only GitHub REST api: https://github.com/tibdex/github-rebase
 but state-full can use local git.
+
+config sources:
+- toml
+- github tems
+- per repo?
