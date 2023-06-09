@@ -9,6 +9,8 @@ This version of bo(rs) acts only as aliases for GitHub's Merge Queue. It has 3 r
 try builds that require rebase can be achieved also using only GitHub REST api: https://github.com/tibdex/github-rebase
 but state-full can use local git.
 
+supporting local tryies (bot triggers workflow in local repository if user gives it access to)
+
 The "master" config is github config as this bot only provides extension to MQ functionalities (although template run would be useful for setting new repos). 
 
 aditional configs sources: (we can probably eliminate them using teams / or just make standalone runs easier as we would only need them for try builds)
